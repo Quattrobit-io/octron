@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/Quattrobit-io/.github/blob/main/SECURITY.md
+    about: Report a vulnerability privately, never in a public issue.
+  - name: What's new in Octron
+    url: https://www.octron.ai/updates
+    about: The changes in each version of Octron.

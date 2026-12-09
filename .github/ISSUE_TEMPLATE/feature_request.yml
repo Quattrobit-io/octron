@@ -1,0 +1,21 @@
+name: Feature request
+description: An idea that would make Octron better for you.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you are trying to do
+      description: The task or the situation, and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you imagine it working.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots, examples, or links. Check that they show nothing private.
