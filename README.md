@@ -12,7 +12,7 @@
 
 <br>
 
-<img src=".github/assets/octron-at-work.gif" alt="Octron at work: a crew of agents, a turn's steps under Working, then its answer">
+https://github.com/user-attachments/assets/25087147-cbc1-47f3-bd78-8ac4ff5b9d7a
 
 </div>
 
