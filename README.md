@@ -11,6 +11,8 @@ Use your existing subscriptions or get started with Maya 1.0, Octron’s built-i
 
 <a href="https://www.octron.ai/download"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/download-dark.svg"><img src=".github/assets/download.svg" alt="Download for macOS" height="44"></picture></a>
 
+[![Latest Octron release](https://img.shields.io/github/v/release/Quattrobit-io/octron?label=version&color=1677f2)](https://github.com/Quattrobit-io/octron/releases/latest)
+
 [What's new](https://www.octron.ai/updates) · [octron.ai](https://www.octron.ai)
 
 <br>
