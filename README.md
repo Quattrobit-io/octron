@@ -3,7 +3,9 @@
 <img src=".github/assets/octron-mark.svg" alt="" width="72"><br>
 <img src=".github/assets/octron-wordmark.svg" alt="Octron" height="50">
 
-**Intelligence in one place.**<br>Your agents, projects, and conversations, connected on your computer.
+**Intelligence in one place.**<br>
+Octron for Mac brings Claude Code, Codex, Antigravity, and Grok together in one multi-agent harness.<br>
+Use your existing subscriptions or get started with Maya 1.0, Octron’s built-in AI model.
 
 <br>
 
