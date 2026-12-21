@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src=".github/assets/octron-mark.svg" alt="" width="72">
-
+<img src=".github/assets/octron-mark.svg" alt="" width="72"><br>
 <img src=".github/assets/octron-wordmark.svg" alt="Octron" height="50">
 
 **Intelligence in one place.**<br>Your agents, projects, and conversations, connected on your computer.
