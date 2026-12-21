@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src=".github/assets/octron-mark.svg" alt="Octron" width="72">
+<img src=".github/assets/octron-mark.svg" alt="" width="72">
 
-# Octron
+<img src=".github/assets/octron-wordmark.svg" alt="Octron" height="50">
 
 **Intelligence in one place.**<br>Your agents, projects, and conversations, connected on your computer.
 
-<a href="https://www.octron.ai/download"><img src=".github/assets/download.svg" alt="Download for macOS" height="44"></a>
+<br>
+
+<a href="https://www.octron.ai/download"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/download-dark.svg"><img src=".github/assets/download.svg" alt="Download for macOS" height="44"></picture></a>
 
 [What's new](https://www.octron.ai/updates) · [octron.ai](https://www.octron.ai)
 
