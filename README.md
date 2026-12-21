@@ -41,6 +41,12 @@ https://github.com/user-attachments/assets/25087147-cbc1-47f3-bd78-8ac4ff5b9d7a
 1. [Download Octron](https://www.octron.ai/download) and open the downloaded file.
 2. Drag Octron into Applications, open it, and sign in.
 
+Or install it from Terminal with one command:
+
+```sh
+curl -fsSL https://octron.ai/install.sh | sh
+```
+
 Octron updates itself. The download link always gives the newest version.
 
 ## Your data
